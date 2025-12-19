@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>ATYPAX Training | Acceso</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="auth-container fade-in">
+
+  <!-- ================= IZQUIERDA ================= -->
+  <div class="auth-info slide-left">
+
+    <div class="brand stagger">
+      <h1>ATYPAX</h1>
+      <span>TRAINING</span>
+    </div>
+
+    <div class="badge stagger">
+      CONTENT CREATOR AI PLATFORM
+    </div>
+
+    <h2 class="stagger">
+      Automatización de Guiones Educativos
+    </h2>
+
+    <p class="subtitle stagger">
+      Plataforma inteligente para la creación de contenido pedagógico con
+      inteligencia artificial.
+    </p>
+
+    <ul class="features stagger">
+      <li>⚡ Generación de contenido en tiempo real</li>
+      <li>🧠 IA generativa especializada en educación</li>
+      <li>📊 Análisis predictivo y métricas</li>
+      <li>🔐 Seguridad institucional</li>
+    </ul>
+
+    <p class="description stagger">
+      Transformamos la forma en que docentes e instituciones crean,
+      estructuran y escalan contenido educativo de alto impacto.
+    </p>
+
+  </div>
+
+  <!-- ================= DERECHA ================= -->
+  <div class="auth-form slide-right">
+
+    <h2 class="stagger">🔐 Acceso a la Plataforma</h2>
+    <p class="stagger">
+      Ingresa con tus credenciales institucionales
+    </p>
+
+    <!-- FORMULARIO -->
+    <form id="loginForm" class="stagger" novalidate>
+
+      <label for="email">Correo institucional</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="docente@atypax.edu"
+        autocomplete="username"
+        required
+      />
+
+      <label for="password">Contraseña</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="••••••••"
+        autocomplete="current-password"
+        required
+      />
+
+      <div class="options">
+        <label>
+          <input type="checkbox" id="remember" />
+          Recordar sesión
+        </label>
+
+        <span class="secure">🔒 Conexión segura</span>
+      </div>
+
+      <!-- BOTÓN (ID OBLIGATORIO) -->
+      <button type="submit" id="loginBtn">
+        ACCEDER AL SISTEMA
+      </button>
+
+      <!-- MENSAJE DE ERROR -->
+      <p id="errorMsg" class="error"></p>
+
+    </form>
+
+    <!-- LOGIN EXTERNO (VISUAL) -->
+    <div class="external stagger">
+    
+      <div class="providers">
+        
+      </div>
+    </div>
+
+    <div class="cofinanced-box">
+        Proyecto cofinanciado por
+    <strong>ProInnóvate</strong><br />
+        del Ministerio de la Producción
+    </div>
+
+  </div>
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

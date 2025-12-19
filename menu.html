@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>ATYPAX | Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+<script>
+  const isAuth =
+    localStorage.getItem("auth") === "true" ||
+    sessionStorage.getItem("auth") === "true";
+  if (!isAuth) window.location.href = "index.html";
+</script>
+
+<div class="menu-container">
+  <h1>¿Qué deseas crear?</h1>
+  <p>Selecciona una plantilla de curso</p>
+   <!-- ✅ ESTE SÍ VA AL FORMULARIO -->
+    <button class="menu-card primary" onclick="goToForm()">
+      📘 Crear curso
+    </button>
+
+  <div class="menu-grid">
+    
+    <button onclick="selectTemplate('docente')">📘 Curso para Docentes</button>
+    <button onclick="selectTemplate('corporativo')">🏢 Curso Corporativo</button>
+    <button onclick="selectTemplate('tecnico')">🛠️ Curso Técnico</button>
+    <button onclick="selectTemplate('intro')">🌱 Curso Introductorio</button>
+    <button onclick="selectTemplate('avanzado')">🚀 Curso Avanzado</button>
+    <button class="danger" onclick="logout()">🔒 Cerrar sesión</button>
+  </div>
+</div>
+
+<script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>ATYPAX | Generación de Curso</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="form.css" />
+</head>
+<body>
+
+<!-- 🔒 PROTECCIÓN DE SESIÓN -->
+<script>
+  const isAuth =
+    localStorage.getItem("auth") === "true" ||
+    sessionStorage.getItem("auth") === "true";
+
+  if (!isAuth) {
+    window.location.href = "index.html";
+  }
+</script>
+
+<div class="form-container">
+
+  <header class="form-header">
+    <h1>📘 Generación de Curso</h1>
+    <p>
+      Completa todos los campos para diseñar tu curso de manera estructurada y pedagógica.
+    </p>
+  </header>
+
+  <form id="courseForm" novalidate>
+
+    <!-- Nombre -->
+    <div class="form-group">
+      <label for="nombre">Nombre </label>
+      <input type="text" id="nombre" required />
+    </div>
+
+    <!-- Correo -->
+    <div class="form-group">
+      <label for="correo">Correo electrónico </label>
+      <input type="email" id="correo" required />
+    </div>
+
+    <!-- Título -->
+    <div class="form-group">
+      <label for="titulo">Título y tema principal </label>
+      <input type="text" id="titulo" required />
+    </div>
+
+    <!-- Público objetivo -->
+    <div class="form-group">
+      <label for="publico">
+        ¿Para quién es?
+        <span>(rol, nivel y dónde lo usarán)</span> 
+      </label>
+      <textarea id="publico" rows="3" required></textarea>
+    </div>
+
+    <!-- Temas -->
+    <div class="form-group">
+      <label for="temas">¿Qué temas debe cubrir el curso? </label>
+      <textarea id="temas" rows="4" required></textarea>
+    </div>
+
+    <!-- Subtemas -->
+    <div class="form-group">
+      <label for="subtemas">¿Qué subtemas debe cubrir el curso? </label>
+      <textarea id="subtemas" rows="4" required></textarea>
+    </div>
+
+    <!-- Resultados -->
+    <div class="form-group">
+      <label for="resultados">
+        Al terminar, tus alumnos deben poder…
+        <span>(usar verbos de acción)</span> 
+      </label>
+      <textarea
+        id="resultados"
+        rows="4"
+        placeholder="Ejemplo: analizar, crear, aplicar, resolver…"
+        required
+      ></textarea>
+    </div>
+
+    <!-- Restricciones -->
+    <div class="form-group">
+      <label for="restricciones">
+        ¿Hay algo que debamos respetar o evitar?
+        <span>(restricciones o preferencias)</span> 
+      </label>
+      <textarea id="restricciones" rows="3" required></textarea>
+    </div>
+
+    <!-- Orden -->
+    <div class="form-group">
+      <label for="orden">¿Tienes algún orden sugerido? </label>
+      <textarea id="orden" rows="3" required></textarea>
+    </div>
+
+    <!-- BOTÓN -->
+    <button type="submit" id="submitBtn" disabled>
+  🚀 Enviar información
+</button>
+
+
+    <!-- MENSAJE -->
+    <p id="formMsg" class="form-msg"></p>
+
+  </form>
+</div>
+
+<!-- JS -->
+<script src="form.js"></script>
+
+</body>
+</html>
